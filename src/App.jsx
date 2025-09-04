@@ -28,7 +28,7 @@ const App = () => {
     setCountries(data);
     }
     catch(error){
-      console.log("Error fetching data: "+error)
+      console.error("Error fetching data: "+error)
     }
   
   };
