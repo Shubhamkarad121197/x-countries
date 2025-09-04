@@ -22,9 +22,15 @@ const App = () => {
   const API_Url = "https://xcountries-backend.azurewebsites.net/all";
 
   const getCountries = async () => {
-    let response = await fetch(API_Url);
+    try{
+        let response = await fetch(API_Url);
     let data = await response.json();
     setCountries(data);
+    }
+    catch(error){
+      console.log("Error fetching data: "+error)
+    }
+  
   };
 
   useEffect(() => {
